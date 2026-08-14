@@ -1,0 +1,33 @@
+{
+  "name": "veil-contracts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Veil Protocol — Soroban smart contracts and Circom ZK circuits for shielded stablecoin transfers on Stellar",
+  "scripts": {
+    "setup:ceremony": "bash scripts/setup-ceremony.sh",
+    "setup:ceremony:subset": "bash scripts/setup-subset-ceremony.sh",
+    "compile:circuit": "bash scripts/compile-circuit.sh",
+    "compile:subset": "bash scripts/compile-subset.sh",
+    "build:contracts": "cd contracts && stellar contract build",
+    "deploy": "bash scripts/deploy.sh",
+    "deploy:pools": "bash scripts/deploy-pools.sh",
+    "deploy:tiers": "bash scripts/deploy-new-tiers.sh",
+    "initialize": "npx tsx scripts/initialize-contracts.ts",
+    "demo": "bash scripts/demo.sh",
+    "demo:e2e": "npx tsx scripts/demo-e2e.ts",
+    "demo:interactive": "bash scripts/demo.sh 2",
+    "generate:proof": "npx tsx scripts/generate-test-proof.ts",
+    "generate:input": "npx tsx scripts/generate-valid-input.ts"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^12.0.0",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0"
+  }
+}

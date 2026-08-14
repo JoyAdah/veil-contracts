@@ -1,0 +1,35 @@
+node_modules/
+dist/
+.env
+.env.local
+
+# Rust / Soroban build
+target/
+contracts/*/target/
+*.d
+
+# Circuit artifacts
+*.wasm
+!circuits/withdraw_js/withdraw.wasm
+
+# ZK ceremony artifacts (large binaries — regenerate via scripts/setup-ceremony.sh)
+circuits/build/*.ptau
+circuits/build/*.zkey
+circuits/build/*.r1cs
+circuits/build/*.sym
+circuits/build/withdraw_js/
+
+# Lock files
+package-lock.json
+circuits/package-lock.json
+
+# Commitment store (populated at runtime)
+.commitments.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
